@@ -12,4 +12,4 @@ After opening the *SpaceGrantEngine* repository, you should get the following pr
 <img src="https://raw.githubusercontent.com/wiki/Colorado-School-of-Mines-Robotics-Club/SpaceGrantEngine/images/reopen_in_container_prompt.png" width="600">  
 If the prompt to reopen in container does not appear, press the button in the bottom left corner of VSCode, then press *Reopen in Container*:  
 <img src="https://raw.githubusercontent.com/wiki/Colorado-School-of-Mines-Robotics-Club/SpaceGrantEngine/images/remote_window_prompt.png" width="600">  
-After reopening in the container, the ROS image will be downloaded, the configured according to the instructions in the Dockerfile.  
+After reopening in the container, the ROS image will be downloaded and configured according to the instructions in the Dockerfile. The image is quite large (~3.6 GB), so it may take a while.  
